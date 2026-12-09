@@ -1,0 +1,23 @@
+{
+  "2025-08": {
+    "label": "Aug (month 2 of Q3; analog of Nov)",
+    "final_ens_qca_lane": 1.943541291160452,
+    "trend_L_only": 1.5248173256812074,
+    "naive_pooled_quote": 2.5099763931850827,
+    "quote_last_regime_persists": 12.280507232704698
+  },
+  "2025-09": {
+    "label": "Sep (month 3 of Q3; analog of Dec)",
+    "final_ens_qca_lane": 1.7860505518992713,
+    "trend_L_only": 2.9325061083860757,
+    "naive_pooled_quote": 4.605883975148929,
+    "quote_last_regime_persists": 19.609715478664565
+  },
+  "2025-10": {
+    "label": "Oct (month 1 of Q4)",
+    "final_ens_qca_lane": 1.5702169285526817,
+    "trend_L_only": 1.3025432252779567,
+    "naive_pooled_quote": 3.3541842080380087,
+    "quote_last_regime_persists": 18.600888249415213
+  }
+}
